@@ -1,6 +1,6 @@
-Welcome to the HeartDrops wiki!
+# Welcome to the HeartDrops wiki!
 
-Default-Config
+[HeartDrops-Config](https://github.com/X00LA/HeartDrops/wiki/Config)
 
 Permissions
 
