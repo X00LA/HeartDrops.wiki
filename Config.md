@@ -2,7 +2,7 @@
 
 This is the default HeartDrops config file.
 You can easily change the various variables by changing the numbers behind the entity name.
-If you want to get hearts from other entitiesm you can esily add the into the list like:
+If you want to get hearts from other entities you can easily add them into the list like:
 
     - 'HORSE : 0.2 : 0 : 1 : 1'
 
