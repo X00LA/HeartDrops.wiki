@@ -2,6 +2,6 @@
 
 [HeartDrops-Config](https://github.com/X00LA/HeartDrops/wiki/Config)
 
-Permissions
+[HeartDrops-Permissions](https://github.com/X00LA/HeartDrops/wiki/Permissions)
 
 Commands
