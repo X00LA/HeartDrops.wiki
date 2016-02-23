@@ -4,4 +4,4 @@
 
 [HeartDrops-Permissions](https://github.com/X00LA/HeartDrops/wiki/Permissions)
 
-Commands
+[HeartDrops-Commands](https://github.com/X00LA/HeartDrops/wiki/Commands)
