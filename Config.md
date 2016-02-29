@@ -2,34 +2,40 @@
 
 This is the default HeartDrops config file.
 You can easily change the various variables by changing the numbers behind the entity name.
-If you want to get hearts from other entities you can easily add them into the list like:
+If you want to get hearts from other entities you can easily add them. Delete the # at the beginning of the line and you good to go.
 
-    - 'HORSE : 0.2 : 0 : 1 : 1'
-***
-or for PVP-Servers
+You can also use different materials and sounds. Look at the lists further down.
 
-    - 'PLAYER : 0.2 : 0 : 1 : 1'
 
-## CONFIG
-
-***
-
-    #the material of the item(it will not be visible on the client)
+    # The material of the item(it will not be visible on the client)
+    # You can change this, but this has no effect to the game or to the player.
+    # For usable materials look here: https://github.com/X00LA/HeartDrops/wiki/Config
     material: 'REDSTONE'
-    #the chance for a double heal
+    # The chance for a double heal.
+    # You can increase or decrease the chance for your players to "win" a double heal.
     doubleHealChance: 0.2
-    #the delay between the spawn of a heart particle
+    # The delay between the spawn of a heart particle.
+    # You can decrease the delay so the heart spawn faster or increase it to let the players wait for their energy.
     particleTime: 15
-    #the sound of an item pickup
+    # The sound of an item pickup.
+    # You can use different sound.
+    # For a list of available sounds look here: https://github.com/X00LA/HeartDrops/wiki/Config
     pickupsound: 'LEVEL_UP'
-    #the volume of the pickup sound
+    # The volume of the pickup sound.
+    # Increase or decrease the volume as your want.
     pickupvolume: 0.5
-    #the pitch of the pickup sound
+    # The pitch of the pickup sound.
+    # Increase or decrease the pitch to make the sound a bit... courious.
     pickuppitch: 0
-    #the amount to heal the player
+    # The amount to heal the player.
+    # 1 means that 1 heart heals half a player heart. So 2 heals a full player heart.
     healAmount: 1
+    ###########################################################################################################
+    # Here you can play with the variables to increase or decrease the amount of given hearts.                #
+    # Pattern: entitytype : dropchance : minimum drop amount : maximumdropamount : maximum of hearts per item #
+    # Example:    ZOMBIE  :     0.2    :         0           :         1         :              1             #
+    ###########################################################################################################
     entities:
-    #Pattern: entitytype : dropchance : minimum drop amount : maximumdropamount : maximum of hearts per item
       - 'ENDERMAN : 0.2 : 0 : 1 : 1'
       - 'CREEPER : 0.2 : 0 : 1 : 1'
       - 'ZOMBIE : 0.2 : 0 : 1 : 1'
@@ -46,3 +52,610 @@ or for PVP-Servers
       - 'ENDER_DRAGON : 0.2 : 0 : 1 : 1'
       - 'WITHER : 0.2 : 0 : 1 : 1'
       - 'SILVERFISH : 0.2 : 0 : 1 : 1'
+    #########################################################################
+    # Uncomment the following entries if you want hearts when killing them. #
+    #########################################################################
+    # - 'CHICKEN : 0.2 : 0 : 1 : 1'
+    # - 'COW : 0.2 : 0 : 1 : 1'
+    # - 'GIANT : 0.2 : 0 : 1 : 1'
+    # - 'GUARDIAN : 0.2 : 0 : 1 : 1'
+    # - 'HORSE : 0.2 : 0 : 1 : 1'
+    # - 'IRON_GOLEM : 0.2 : 0 : 1 : 1'
+    # - 'MUSHROOM_COW : 0.2 : 0 : 1 : 1'
+    # - 'OCELOT : 0.2 : 0 : 1 : 1'
+    # - 'PIG : 0.2 : 0 : 1 : 1'
+    # - 'PLAYER : 0.2 : 0 : 1 : 1'
+    # - 'RABBIT : 0.2 : 0 : 1 : 1'
+    # - 'SHEEP : 0.2 : 0 : 1 : 1'
+    # - 'SNOWMAN : 0.2 : 0 : 1 : 1'
+    # - 'SQUID : 0.2 : 0 : 1 : 1'
+    # - 'VILLAGER : 0.2 : 0 : 1 : 1'
+    # - 'WOLF : 0.2 : 0 : 1 : 1'
+
+***
+
+###List of available sounds:
+
+	AMBIENCE_CAVE 
+	AMBIENCE_RAIN 
+	AMBIENCE_THUNDER 
+	ANVIL_BREAK 
+	ANVIL_LAND 
+	ANVIL_USE 
+	ARROW_HIT 
+	BAT_DEATH 
+	BAT_HURT 
+	BAT_IDLE 
+	BAT_LOOP 
+	BAT_TAKEOFF 
+	BLAZE_BREATH 
+	BLAZE_DEATH 
+	BLAZE_HIT 
+	BURP 
+	CAT_HISS 
+	CAT_HIT 
+	CAT_MEOW 
+	CAT_PURR 
+	CAT_PURREOW 
+	CHEST_CLOSE 
+	CHEST_OPEN 
+	CHICKEN_EGG_POP 
+	CHICKEN_HURT 
+	CHICKEN_IDLE 
+	CHICKEN_WALK 
+	CLICK 
+	COW_HURT 
+	COW_IDLE 
+	COW_WALK 
+	CREEPER_DEATH 
+	CREEPER_HISS 
+	DIG_GRASS 
+	DIG_GRAVEL 
+	DIG_SAND 
+	DIG_SNOW 
+	DIG_STONE 
+	DIG_WOOD 
+	DIG_WOOL 
+	DONKEY_ANGRY 
+	DONKEY_DEATH 
+	DONKEY_HIT 
+	DONKEY_IDLE 
+	DOOR_CLOSE 
+	DOOR_OPEN 
+	DRINK 
+	EAT 
+	ENDERDRAGON_DEATH 
+	ENDERDRAGON_GROWL 
+	ENDERDRAGON_HIT 
+	ENDERDRAGON_WINGS 
+	ENDERMAN_DEATH 
+	ENDERMAN_HIT 
+	ENDERMAN_IDLE 
+	ENDERMAN_SCREAM 
+	ENDERMAN_STARE 
+	ENDERMAN_TELEPORT 
+	EXPLODE 
+	FALL_BIG 
+	FALL_SMALL 
+	FIRE 
+	FIRE_IGNITE 
+	FIREWORK_BLAST 
+	FIREWORK_BLAST2 
+	FIREWORK_LARGE_BLAST 
+	FIREWORK_LARGE_BLAST2 
+	FIREWORK_LAUNCH 
+	FIREWORK_TWINKLE 
+	FIREWORK_TWINKLE2 
+	FIZZ 
+	FUSE 
+	GHAST_CHARGE 
+	GHAST_DEATH 
+	GHAST_FIREBALL 
+	GHAST_MOAN 
+	GHAST_SCREAM 
+	GHAST_SCREAM2 
+	GLASS 
+	HORSE_ANGRY 
+	HORSE_ARMOR 
+	HORSE_BREATHE 
+	HORSE_DEATH 
+	HORSE_GALLOP 
+	HORSE_HIT 
+	HORSE_IDLE 
+	HORSE_JUMP 
+	HORSE_LAND 
+	HORSE_SADDLE 
+	HORSE_SKELETON_DEATH 
+	HORSE_SKELETON_HIT 
+	HORSE_SKELETON_IDLE 
+	HORSE_SOFT 
+	HORSE_WOOD 
+	HORSE_ZOMBIE_DEATH 
+	HORSE_ZOMBIE_HIT 
+	HORSE_ZOMBIE_IDLE 
+	HURT_FLESH 
+	IRONGOLEM_DEATH 
+	IRONGOLEM_HIT 
+	IRONGOLEM_THROW 
+	IRONGOLEM_WALK 
+	ITEM_BREAK 
+	ITEM_PICKUP 
+	LAVA 
+	LAVA_POP 
+	LEVEL_UP 
+	MAGMACUBE_JUMP 
+	MAGMACUBE_WALK 
+	MAGMACUBE_WALK2 
+	MINECART_BASE 
+	MINECART_INSIDE 
+	NOTE_BASS 
+	NOTE_BASS_DRUM 
+	NOTE_BASS_GUITAR 
+	NOTE_PIANO 
+	NOTE_PLING 
+	NOTE_SNARE_DRUM 
+	NOTE_STICKS 
+	ORB_PICKUP 
+	PIG_DEATH 
+	PIG_IDLE 
+	PIG_WALK 
+	PISTON_EXTEND 
+	PISTON_RETRACT 
+	PORTAL 
+	PORTAL_TRAVEL 
+	PORTAL_TRIGGER 
+	SHEEP_IDLE 
+	SHEEP_SHEAR 
+	SHEEP_WALK 
+	SHOOT_ARROW 
+	SILVERFISH_HIT 
+	SILVERFISH_IDLE 
+	SILVERFISH_KILL 
+	SILVERFISH_WALK 
+	SKELETON_DEATH 
+	SKELETON_HURT 
+	SKELETON_IDLE 
+	SKELETON_WALK 
+	SLIME_ATTACK 
+	SLIME_WALK 
+	SLIME_WALK2 
+	SPIDER_DEATH 
+	SPIDER_IDLE 
+	SPIDER_WALK 
+	SPLASH 
+	SPLASH2 
+	STEP_GRASS 
+	STEP_GRAVEL 
+	STEP_LADDER 
+	STEP_SAND 
+	STEP_SNOW 
+	STEP_STONE 
+	STEP_WOOD 
+	STEP_WOOL 
+	SUCCESSFUL_HIT 
+	SWIM 
+	VILLAGER_DEATH 
+	VILLAGER_HAGGLE 
+	VILLAGER_HIT 
+	VILLAGER_IDLE 
+	VILLAGER_NO 
+	VILLAGER_YES 
+	WATER 
+	WITHER_DEATH 
+	WITHER_HURT 
+	WITHER_IDLE 
+	WITHER_SHOOT 
+	WITHER_SPAWN 
+	WOLF_BARK 
+	WOLF_DEATH 
+	WOLF_GROWL 
+	WOLF_HOWL 
+	WOLF_HURT 
+	WOLF_PANT 
+	WOLF_SHAKE 
+	WOLF_WALK 
+	WOLF_WHINE 
+	WOOD_CLICK 
+	ZOMBIE_DEATH 
+	ZOMBIE_HURT 
+	ZOMBIE_IDLE 
+	ZOMBIE_INFECT 
+	ZOMBIE_METAL 
+	ZOMBIE_PIG_ANGRY 
+	ZOMBIE_PIG_DEATH 
+	ZOMBIE_PIG_HURT 
+	ZOMBIE_PIG_IDLE 
+	ZOMBIE_REMEDY 
+	ZOMBIE_UNFECT 
+	ZOMBIE_WALK 
+	ZOMBIE_WOOD 
+	ZOMBIE_WOODBREAK 
+
+***
+###List of available Materials:
+
+	ACACIA_DOOR 
+	ACACIA_DOOR_ITEM 
+	ACACIA_FENCE 
+	ACACIA_FENCE_GATE 
+	ACACIA_STAIRS 
+	ACTIVATOR_RAIL 
+	AIR 
+	ANVIL 
+	APPLE 
+	ARMOR_STAND 
+	ARROW 
+	BAKED_POTATO 
+	BANNER 
+	BARRIER 
+	BEACON 
+	BED 
+	BED_BLOCK 
+	BEDROCK 
+	BIRCH_DOOR 
+	BIRCH_DOOR_ITEM 
+	BIRCH_FENCE 
+	BIRCH_FENCE_GATE 
+	BIRCH_WOOD_STAIRS 
+	BLAZE_POWDER 
+	BLAZE_ROD 
+	BOAT 
+	BONE 
+	BOOK 
+	BOOK_AND_QUILL 
+	BOOKSHELF 
+	BOW 
+	BOWL 
+	BREAD 
+	BREWING_STAND 
+	BREWING_STAND_ITEM 
+	BRICK 
+	BRICK_STAIRS 
+	BROWN_MUSHROOM 
+	BUCKET 
+	BURNING_FURNACE 
+	CACTUS 
+	CAKE 
+	CAKE_BLOCK 
+	CARPET 
+	CARROT 
+	CARROT_ITEM 
+	CARROT_STICK 
+	CAULDRON 
+	CAULDRON_ITEM 
+	CHAINMAIL_BOOTS 
+	CHAINMAIL_CHESTPLATE 
+	CHAINMAIL_HELMET 
+	CHAINMAIL_LEGGINGS 
+	CHEST 
+	CLAY 
+	CLAY_BALL 
+	CLAY_BRICK 
+	COAL 
+	COAL_BLOCK 
+	COAL_ORE 
+	COBBLE_WALL 
+	COBBLESTONE 
+	COBBLESTONE_STAIRS 
+	COCOA 
+	COMMAND 
+	COMMAND_MINECART 
+	COMPASS 
+	COOKED_BEEF 
+	COOKED_CHICKEN 
+	COOKED_FISH 
+	COOKED_MUTTON 
+	COOKED_RABBIT 
+	COOKIE 
+	CROPS 
+	DARK_OAK_DOOR 
+	DARK_OAK_DOOR_ITEM 
+	DARK_OAK_FENCE 
+	DARK_OAK_FENCE_GATE 
+	DARK_OAK_STAIRS 
+	DAYLIGHT_DETECTOR 
+	DAYLIGHT_DETECTOR_INVERTED 
+	DEAD_BUSH 
+	DETECTOR_RAIL 
+	DIAMOND 
+	DIAMOND_AXE 
+	DIAMOND_BARDING 
+	DIAMOND_BLOCK 
+	DIAMOND_BOOTS 
+	DIAMOND_CHESTPLATE 
+	DIAMOND_HELMET 
+	DIAMOND_HOE 
+	DIAMOND_LEGGINGS 
+	DIAMOND_ORE 
+	DIAMOND_PICKAXE 
+	DIAMOND_SPADE 
+	DIAMOND_SWORD 
+	DIODE 
+	DIODE_BLOCK_OFF 
+	DIODE_BLOCK_ON 
+	DIRT 
+	DISPENSER 
+	DOUBLE_PLANT 
+	DOUBLE_STEP 
+	DOUBLE_STONE_SLAB2 
+	DRAGON_EGG 
+	DROPPER 
+	EGG 
+	EMERALD 
+	EMERALD_BLOCK 
+	EMERALD_ORE 
+	EMPTY_MAP 
+	ENCHANTED_BOOK 
+	ENCHANTMENT_TABLE 
+	ENDER_CHEST 
+	ENDER_PEARL 
+	ENDER_PORTAL 
+	ENDER_PORTAL_FRAME 
+	ENDER_STONE 
+	EXP_BOTTLE 
+	EXPLOSIVE_MINECART 
+	EYE_OF_ENDER 
+	FEATHER 
+	FENCE 
+	FENCE_GATE 
+	FERMENTED_SPIDER_EYE 
+	FIRE 
+	FIREBALL 
+	FIREWORK 
+	FIREWORK_CHARGE 
+	FISHING_ROD 
+	FLINT 
+	FLINT_AND_STEEL 
+	FLOWER_POT 
+	FLOWER_POT_ITEM 
+	FURNACE 
+	GHAST_TEAR 
+	GLASS 
+	GLASS_BOTTLE 
+	GLOWING_REDSTONE_ORE 
+	GLOWSTONE 
+	GLOWSTONE_DUST 
+	GOLD_AXE 
+	GOLD_BARDING 
+	GOLD_BLOCK 
+	GOLD_BOOTS 
+	GOLD_CHESTPLATE 
+	GOLD_HELMET 
+	GOLD_HOE 
+	GOLD_INGOT 
+	GOLD_LEGGINGS 
+	GOLD_NUGGET 
+	GOLD_ORE 
+	GOLD_PICKAXE 
+	GOLD_PLATE 
+	GOLD_RECORD 
+	GOLD_SPADE 
+	GOLD_SWORD 
+	GOLDEN_APPLE 
+	GOLDEN_CARROT 
+	GRASS 
+	GRAVEL 
+	GREEN_RECORD 
+	GRILLED_PORK 
+	HARD_CLAY 
+	HAY_BLOCK 
+	HOPPER 
+	HOPPER_MINECART 
+	HUGE_MUSHROOM_1 
+	HUGE_MUSHROOM_2 
+	ICE 
+	INK_SACK 
+	IRON_AXE 
+	IRON_BARDING 
+	IRON_BLOCK 
+	IRON_BOOTS 
+	IRON_CHESTPLATE 
+	IRON_DOOR 
+	IRON_DOOR_BLOCK 
+	IRON_FENCE 
+	IRON_HELMET 
+	IRON_HOE 
+	IRON_INGOT 
+	IRON_LEGGINGS 
+	IRON_ORE 
+	IRON_PICKAXE 
+	IRON_PLATE 
+	IRON_SPADE 
+	IRON_SWORD 
+	IRON_TRAPDOOR 
+	ITEM_FRAME 
+	JACK_O_LANTERN 
+	JUKEBOX 
+	JUNGLE_DOOR 
+	JUNGLE_DOOR_ITEM 
+	JUNGLE_FENCE 
+	JUNGLE_FENCE_GATE 
+	JUNGLE_WOOD_STAIRS 
+	LADDER 
+	LAPIS_BLOCK 
+	LAPIS_ORE 
+	LAVA 
+	LAVA_BUCKET 
+	LEASH 
+	LEATHER 
+	LEATHER_BOOTS 
+	LEATHER_CHESTPLATE 
+	LEATHER_HELMET 
+	LEATHER_LEGGINGS 
+	LEAVES 
+	LEAVES_2 
+	LEVER 
+	LOG 
+	LOG_2 
+	LONG_GRASS 
+	MAGMA_CREAM 
+	MAP 
+	MELON 
+	MELON_BLOCK 
+	MELON_SEEDS 
+	MELON_STEM 
+	MILK_BUCKET 
+	MINECART 
+	MOB_SPAWNER 
+	MONSTER_EGG 
+	MONSTER_EGGS 
+	MOSSY_COBBLESTONE 
+	MUSHROOM_SOUP 
+	MUTTON 
+	MYCEL 
+	NAME_TAG 
+	NETHER_BRICK 
+	NETHER_BRICK_ITEM 
+	NETHER_BRICK_STAIRS 
+	NETHER_FENCE 
+	NETHER_STALK 
+	NETHER_STAR 
+	NETHER_WARTS 
+	NETHERRACK 
+	NOTE_BLOCK 
+	OBSIDIAN 
+	PACKED_ICE 
+	PAINTING 
+	PAPER 
+	PISTON_BASE 
+	PISTON_EXTENSION 
+	PISTON_MOVING_PIECE 
+	PISTON_STICKY_BASE 
+	POISONOUS_POTATO 
+	PORK 
+	PORTAL 
+	POTATO 
+	POTATO_ITEM 
+	POTION 
+	POWERED_MINECART 
+	POWERED_RAIL 
+	PRISMARINE 
+	PRISMARINE_CRYSTALS 
+	PRISMARINE_SHARD 
+	PUMPKIN 
+	PUMPKIN_PIE 
+	PUMPKIN_SEEDS 
+	PUMPKIN_STEM 
+	QUARTZ 
+	QUARTZ_BLOCK 
+	QUARTZ_ORE 
+	QUARTZ_STAIRS 
+	RABBIT 
+	RABBIT_FOOT 
+	RABBIT_HIDE 
+	RABBIT_STEW 
+	RAILS 
+	RAW_BEEF 
+	RAW_CHICKEN 
+	RAW_FISH 
+	RECORD_10 
+	RECORD_11 
+	RECORD_12 
+	RECORD_3 
+	RECORD_4 
+	RECORD_5 
+	RECORD_6 
+	RECORD_7 
+	RECORD_8 
+	RECORD_9 
+	RED_MUSHROOM 
+	RED_ROSE 
+	RED_SANDSTONE 
+	RED_SANDSTONE_STAIRS 
+	REDSTONE 
+	REDSTONE_BLOCK 
+	REDSTONE_COMPARATOR 
+	REDSTONE_COMPARATOR_OFF 
+	REDSTONE_COMPARATOR_ON 
+	REDSTONE_LAMP_OFF 
+	REDSTONE_LAMP_ON 
+	REDSTONE_ORE 
+	REDSTONE_TORCH_OFF 
+	REDSTONE_TORCH_ON 
+	REDSTONE_WIRE 
+	ROTTEN_FLESH 
+	SADDLE 
+	SAND 
+	SANDSTONE 
+	SANDSTONE_STAIRS 
+	SAPLING 
+	SEA_LANTERN 
+	SEEDS 
+	SHEARS 
+	SIGN 
+	SIGN_POST 
+	SKULL 
+	SKULL_ITEM 
+	SLIME_BALL 
+	SLIME_BLOCK 
+	SMOOTH_BRICK 
+	SMOOTH_STAIRS 
+	SNOW 
+	SNOW_BALL 
+	SNOW_BLOCK 
+	SOIL 
+	SOUL_SAND 
+	SPECKLED_MELON 
+	SPIDER_EYE 
+	SPONGE 
+	SPRUCE_DOOR 
+	SPRUCE_DOOR_ITEM 
+	SPRUCE_FENCE 
+	SPRUCE_FENCE_GATE 
+	SPRUCE_WOOD_STAIRS 
+	STAINED_CLAY 
+	STAINED_GLASS 
+	STAINED_GLASS_PANE 
+	STANDING_BANNER 
+	STATIONARY_LAVA 
+	STATIONARY_WATER 
+	STEP 
+	STICK 
+	STONE 
+	STONE_AXE 
+	STONE_BUTTON 
+	STONE_HOE 
+	STONE_PICKAXE 
+	STONE_PLATE 
+	STONE_SLAB2 
+	STONE_SPADE 
+	STONE_SWORD 
+	STORAGE_MINECART 
+	STRING 
+	SUGAR 
+	SUGAR_CANE 
+	SUGAR_CANE_BLOCK 
+	SULPHUR 
+	THIN_GLASS 
+	TNT 
+	TORCH 
+	TRAP_DOOR 
+	TRAPPED_CHEST 
+	TRIPWIRE 
+	TRIPWIRE_HOOK 
+	VINE 
+	WALL_BANNER 
+	WALL_SIGN 
+	WATCH 
+	WATER 
+	WATER_BUCKET 
+	WATER_LILY 
+	WEB 
+	WHEAT 
+	WOOD 
+	WOOD_AXE 
+	WOOD_BUTTON 
+	WOOD_DOOR 
+	WOOD_DOUBLE_STEP 
+	WOOD_HOE 
+	WOOD_PICKAXE 
+	WOOD_PLATE 
+	WOOD_SPADE 
+	WOOD_STAIRS 
+	WOOD_STEP 
+	WOOD_SWORD 
+	WOODEN_DOOR 
+	WOOL 
+	WORKBENCH 
+	WRITTEN_BOOK 
+	YELLOW_FLOWER 
