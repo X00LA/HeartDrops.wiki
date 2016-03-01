@@ -20,7 +20,7 @@ You can also use different materials and sounds. Look at the lists further down.
     # The sound of an item pickup.
     # You can use different sound.
     # For a list of available sounds look here: https://github.com/X00LA/HeartDrops/wiki/Config
-    pickupsound: 'LEVEL_UP'
+    pickupsound: 'ENTITY_PLAYER_LEVELUP'
     # The volume of the pickup sound.
     # Increase or decrease the volume as your want.
     pickupvolume: 0.5
